@@ -1,0 +1,29 @@
+# 资产与中间产物不入库
+*.pak
+*.blend
+*.blend1
+*.fbx
+*.pmx
+*.pmd
+*.vmd
+*.uasset
+*.uexp
+*.ubulk
+*.glb
+*.gltf
+*.usmap
+*.png
+*.jpg
+*.tga
+*.dds
+
+# 输出与临时
+build/
+logs/
+__pycache__/
+*.pyc
+
+# 编辑器
+.vs/
+.vscode/
+*.sln
